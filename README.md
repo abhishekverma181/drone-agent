@@ -104,7 +104,7 @@ drone-agent/
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/honestcorrupt/drone-agent.git
+git clone https://github.com/abhishekverma181/drone-agent.git
 cd drone-agent
 ```
 
